@@ -20,7 +20,7 @@ This repository hosts the **official NetMind installers and updates** (in [Relea
 
 | System | Installer | Version |
 |---|---|---|
-| **Windows 11** (64-bit) | [NetMind-Setup-Windows.exe](https://github.com/Shadownikka/NetMind/releases/download/v2.1.2-windows/NetMind-Setup-Windows.exe) | v2.1.2 |
+| **Windows 11** (64-bit) | [NetMind-Setup-Windows.exe](https://github.com/Shadownikka/NetMind/releases/download/v2.1.4.1-windows/NetMind-Setup-Windows.exe) | v2.1.4.1 |
 | **Linux** (64-bit: Ubuntu, Debian, Kali, Fedora, Arch and similar) | [NetMind-Setup](https://github.com/Shadownikka/NetMind/releases/latest/download/NetMind-Setup) | [latest](https://github.com/Shadownikka/NetMind/releases/latest) |
 
 Once installed, the app updates itself. You don't need to come back here for new versions.
@@ -29,12 +29,7 @@ Once installed, the app updates itself. You don't need to come back here for new
 
 Beta builds are marked **Pre-release** on the [Releases](https://github.com/Shadownikka/NetMind/releases) page. They are still being tested and are **not** offered as automatic updates. Install one only if you want to try new features early.
 
-| Beta | What's new |
-|---|---|
-| [Linux v2.1.3 beta](https://github.com/Shadownikka/NetMind/releases/tag/v2.1.3-linux-beta) | Smarter AI Chat and Autopilot, real device names, renaming devices, router name import, a Free-plan install without the AI |
-| [Windows v2.1.3.1 beta](https://github.com/Shadownikka/NetMind/releases/tag/v2.1.3.1-beta) | Real device names, renaming devices, router name import, a Free-plan install without the AI |
-
-Linux releases include a `SHA256SUMS` file. Check your download with `sha256sum -c SHA256SUMS`.
+No beta builds right now.
 
 > **Only download NetMind from this page or from [netmindapp.com](https://netmindapp.com/download.html).**
 
@@ -78,7 +73,7 @@ Prices and how to upgrade: [netmindapp.com/pricing](https://netmindapp.com/prici
 ## Privacy
 
 - **The AI runs on your own computer** (Llama 3.1). Your chat messages and network data are not sent to an AI service.
-- **From version 2.1.3 (in beta now), device names and models never leave your network.** The cloud dashboard only sees labels such as `Device-23`, with their speeds and status. Older versions also send device names to your dashboard.
+- **Since Linux v2.1.2 and Windows v2.1.3, device names and models never leave your network.** The cloud dashboard only sees labels such as `Device-23`, with their speeds and status. Older versions also send device names to your dashboard.
 - NetMind measures how much data each device uses. It does **not** read the content of anyone's traffic.
 
 Full details: [Privacy Policy](https://netmindapp.com/privacy.html).
