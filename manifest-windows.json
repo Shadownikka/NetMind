@@ -1,15 +1,12 @@
 {
-  "version": "2.1.4",
+  "version": "2.1.4.1",
   "platform": "windows",
-  "release_date": "2026-12-04",
+  "release_date": "2026-12-05",
   "changelog": [
-    "Fixed: other devices no longer lose most of their download speed while NetMind runs on Wi-Fi (Wi-Fi power saving is turned off while NetMind runs and restored when you stop it)",
-    "Fixed: AutoPilot now removes its limit from a device once that device's big download is over",
-    "Improved (security): NetMind's data folder can only be opened by administrators, and updates are checked before they install",
-    "New: the installer shows the Terms of Service and Privacy Policy, which you accept before installing",
-    "Improved: NetMind logo in the installer window",
-    "Tip: for full speed, connect the NetMind computer to your router by cable"
+    "Fixed: automatic updates no longer fail with \"Permission denied\" when a file from the previous update was left behind",
+    "Fixed: clicking Start again after Stop (without closing NetMind) no longer leaves devices without internet",
+    "Fixed: the installer now asks you to close NetMind first if it is running, instead of failing"
   ],
-  "update_url": "https://github.com/Shadownikka/NetMind/releases/download/v2.1.4-windows/netmind-update-windows-v2.1.4.tar.gz",
-  "sha256": "9da466194ca89ec7691cc320c17b38b43abfe28a01185ae10f0bdba500e5dffb"
+  "update_url": "https://github.com/Shadownikka/NetMind/releases/download/v2.1.4.1-windows/netmind-update-windows-v2.1.4.1.tar.gz",
+  "sha256": "36ccb8fe278d1911631a99f187b9dac49c649de72aac039cb0d64b6ec451622b"
 }
